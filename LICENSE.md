@@ -4,7 +4,7 @@
 
 # kitloom Commercial License Agreement
 
-Last updated: 2026-11-06
+Last updated: 2026-11-23
 
 Copyright © 2026 Kitloom. All rights reserved.
 
@@ -18,11 +18,11 @@ The Software is sold exclusively to businesses and professional developers for u
 
 ## 2. Definitions
 
-- **"Product"** means the edition you licensed: **Kitloom for Filament** or **Kitloom for Nova**, as described at https://kitloom.dev/pricing.
-- **"Software"** means the commercial kitloom packages included in your Product, including packages added to it during your Update Period, their source code, assets, documentation and any Updates.
+- **"Product"** means the edition you licensed: **Kitloom for Filament** or **Kitloom for Nova**, as described at https://kitloom.dev/services.
+- **"Software"** means the commercial kitloom packages included in your Product on the last day of your Update Period — those it had when you purchased and those added to it since — with their source code, assets, documentation and any Updates. The kitloom mobile app for iOS and Android, its source code and the packages that serve only that app (kitloom/mobile-apps and its admin packages) are not part of any Product: they are provided only together with the app, under a separate agreement.
 - **"Project"** means one production website or application, served from one primary domain and its subdomains, regardless of the number of servers.
 - **"Development Environments"** means local, testing and staging copies of a Project that are not publicly used. They do not count as separate Projects.
-- **"Updates"** means new versions, fixes and improvements of the Software released during the Update Period.
+- **"Updates"** means new versions of the Software: fixes, improvements and new features of its packages.
 - **"Update Period"** means 12 months from the date of purchase or renewal.
 - **"Client"** means a third party for whom you build or maintain a Project.
 
@@ -30,10 +30,11 @@ The Software is sold exclusively to businesses and professional developers for u
 
 Subject to this Agreement and payment of the applicable fee, we grant you a non-exclusive, non-transferable (except as stated in Section 5), worldwide license to install, use and modify the Software:
 
-- **Single Project license:** in one Project and its Development Environments.
-- **Unlimited license:** in an unlimited number of Projects owned by you or built by you for your Clients, and their Development Environments.
+- in **one Project** and its Development Environments.
 
-The license is perpetual for the versions of the Software released during your Update Period. You may keep using those versions after the Update Period ends.
+Every license is a license for a single Project; each further Project needs a license of its own.
+
+The license is perpetual. After your Update Period ends it keeps covering the Software in every version we release of it, as Section 6 says; packages first released after that day are not covered until you renew.
 
 ## 4. Restrictions
 
@@ -44,7 +45,7 @@ You may not:
 3. share your license key or package access credentials with anyone who is not your employee or contractor working on your Projects;
 4. use the Software, in whole or in part, to create a product that competes with the Software, such as a CMS, an admin panel, or a package, plugin, theme or template that offers the Software's features to people who have no license for it;
 5. remove or alter any copyright, license or attribution notices in the Software;
-6. use the Software in more Projects than your license allows.
+6. use one license in more than one Project.
 
 **Your own extensions.** Restrictions 1, 2 and 4 do not cover modules, themes and other extensions you make for the Software that need the Software to run. You may use, sell or publish them under a license of your choice, free or paid, as long as they do not include the Software or substantial parts of it and say that their users need their own license for the Software. Code that the Software's generators (such as `kitloom:make-module` and `kitloom:make-theme`) write for you is yours and may be part of such an extension.
 
@@ -52,14 +53,17 @@ You may not:
 
 You may use the Software to build Projects for your Clients.
 
-- With a **Single Project license**, each Client Project requires its own license. You may transfer that license to the Client when you hand over the Project.
-- With an **Unlimited license**, your Client Projects are covered as long as you build or maintain them. If a Client takes over a Project and you no longer maintain it, the Client must obtain its own license to receive Updates.
+Each Client Project requires its own license. You may transfer that license to the Client when you hand over the Project; its Update Period goes with it and does not start again.
 
 Your Client may use and modify the Software as part of its Project, but may not extract it for use in other Projects or redistribute it.
 
 ## 6. Updates and Renewal
 
-During the Update Period, you may download Updates through the private package repository, using the access credentials we issue for your license. After the Update Period ends, you may renew your license at the renewal price in effect at that time to receive further Updates. Without renewal, the Software keeps working, but you will not receive new versions.
+During the Update Period, you may download through the private package repository, using the access credentials we issue for your license, the Updates of your Product's packages and every package we add to your Product.
+
+After the Update Period ends, you keep receiving the Updates of the packages that were part of your Product on its last day — fixes and new features alike — at no charge. Packages first released after that day are not included. Renewing your license, at the renewal price in effect at that time, starts a new Update Period and adds the packages released until its end. Without renewal, the Software keeps working and keeps being updated; only the newer packages stay out of reach.
+
+We decide what an Update contains and when it is released, and we may stop releasing Updates of a package we no longer maintain.
 
 The Software contains no license verification; the access credentials are needed only to download from the private package repository. You may keep copies of the packages you have downloaded — in your version control or in a private package repository of your own — and continue to install them in the Projects your license covers, during and after the Update Period and whether or not the private package repository remains available.
 
@@ -113,7 +117,7 @@ This Agreement is governed by the laws of the Province of Manitoba and the feder
 ## 15. General
 
 - **Entire agreement.** This Agreement is the entire agreement between you and us about the Software and replaces any prior understandings.
-- **Changes.** We may update this Agreement for future purchases and renewals. The version you accepted applies to your current Update Period.
+- **Changes.** We may update this Agreement for future purchases and renewals. The version you accepted applies to your license until you renew it.
 - **Resellers.** If you buy through a reseller or payment platform, that platform processes payment only. This Agreement is still between you and us.
 - **Severability.** If any provision is found unenforceable, the rest of the Agreement remains in effect.
 - **No waiver.** Not enforcing a provision is not a waiver of our right to enforce it later.
